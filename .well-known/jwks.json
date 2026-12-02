@@ -1,0 +1,16 @@
+{
+  "keys": [
+    {
+      "kty": "OKP",
+      "crv": "Ed25519",
+      "x": "kWTjhgOEprTmJNHZWLLsi_W6edxxxFybavJvf4Mj6u8",
+      "alg": "Ed25519",
+      "kid": "2026-12-02_d13",
+      "use": "sig",
+      "aauth": {
+        "device": "m5",
+        "created": "2026-12-02"
+      }
+    }
+  ]
+}

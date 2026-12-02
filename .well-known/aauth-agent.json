@@ -1,0 +1,7 @@
+{
+  "issuer": "https://hellocoop.github.io/casa-agent",
+  "jwks_uri": "https://hellocoop.github.io/casa-agent/.well-known/jwks.json",
+  "client_name": "Hell\u014d CASA scan agent",
+  "logo_uri": "https://avatars.githubusercontent.com/u/75753538?v=4",
+  "description": "Test agent used only to run the authenticated OWASP ZAP scan of messages.connect.aauth.dev for the CASA AL1 assessment of AAuth for Messages. Acts only for a Hell\u014d test account."
+}
